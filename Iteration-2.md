@@ -1,7 +1,7 @@
 ## ### Welcome to the Payroll wiki!
 ### **Welcome to the Legends-PayrollProject- wiki!**
 
-This place is for all detail about iteration 1:
+This place is for all detail about iteration 2:
 
 In iteration one we are on the second stage of developing our Payroll site, in this iteration we are intensifying our project by developing advance features We have developed a edit profile page for our website through which employers can edit their profile. We also have made a Manage employees page in which we can add or delete employees accordingly. We also have customer service page which provides the information of our website. 
 ## Tushant Mehta - Worked on the Edit Profile page (3 marks)
@@ -14,40 +14,35 @@ As well as, As here we provide use cases, class diagrams and wireframes for our 
 ***
 
 ### **Our use cases are:**
-SignUp:
+Edit Profile:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/signup.png)
 
-Login:
+Manage Employees:
 ![](https:/github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/customerService.jpeg)
 
-Logout:
+Customer Service:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/logout.png)
-
-Reset Password: 
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/ForgotPassword.png)
 
 
 
 ### **Our class diagram:**
 
-Employer:
+Employee:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/classDiagram/iteration1.png)
 
 
 ### **WireFrames:**
 
-SignUp Page:
+Edit Profile:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/signUp.jpeg)
 
-Login Page:
+Manage Employees:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/LogIn.jpeg)
 
-Profile Page:
+Customer Service:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/homePage.jpeg)
 
 
-Reset Password:
-![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/resetPassword.jpeg)
 
 ***
 
