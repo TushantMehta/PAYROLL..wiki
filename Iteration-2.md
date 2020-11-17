@@ -3,7 +3,7 @@
 
 This place is for all detail about iteration 2:
 
-In iteration one we are on the second stage of developing our Payroll site, in this iteration we are intensifying our project by developing advance features We have developed a edit profile page for our website through which employers can edit their profile. We also have made a Manage employees page in which we can add or delete employees accordingly. We also have customer service page which provides the information of our website. 
+In iteration two we are on the second stage of developing our Payroll site, in this iteration we are intensifying our project by developing advance features We have developed a edit profile page for our website through which employers can edit their profile. We also have made a Manage employees page in which we can add or delete employees accordingly. We also have customer service page which provides the information of our website. 
 ## Tushant Mehta - Worked on the Edit Profile page (3 marks)
 ## Jaisika Singh - worked on Manage Employees Page (4 marks)
 ## Varun Sidhu - Worked on customer service page (3 marks)
