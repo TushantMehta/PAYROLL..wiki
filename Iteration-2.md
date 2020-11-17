@@ -18,7 +18,7 @@ SignUp:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/signup.png)
 
 Login:
-![](https://github.com/TushantMehta/PAYROLL./img/iteration 2.png)
+![](https:/github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/customerService.jpeg)
 
 Logout:
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/logout.png)
