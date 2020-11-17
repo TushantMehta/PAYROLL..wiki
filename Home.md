@@ -16,39 +16,39 @@ As well as, As here we provide use cases, class diagrams and wireframes for our 
 
 ### **Our use cases are:**
 SignUp:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/use%20cases/signup.png)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/signup.png)
 
 Login:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/use%20cases/login.png)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/login.png)
 
 Logout:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/use%20cases/logout.png)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/logout.png)
 
 Reset Password: 
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/use%20cases/ForgotPassword.png)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/use%20cases/ForgotPassword.png)
 
 
 
 ### **Our class diagram:**
 
 Employer:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/classDiagram/iteration1.png)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/classDiagram/iteration1.png)
 
 
 ### **WireFrames:**
 
 SignUp Page:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/wireframes/signUp.jpeg)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/signUp.jpeg)
 
 Login Page:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/wireframes/LogIn.jpeg)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/LogIn.jpeg)
 
 Profile Page:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/wireframes/homePage.jpeg)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/homePage.jpeg)
 
 
 Reset Password:
-![](https://github.com/TushantMehta/PAYROLL./tree/master/img/wireframes/resetPassword.jpeg)
+![](https://github.com/TushantMehta/PAYROLL./blob/master/img/wireframes/resetPassword.jpeg)
 
 ***
 
