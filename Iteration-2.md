@@ -54,40 +54,39 @@ Reset Password:
 
 
 ### **Meeting detail:**
-
-25th October-
-we have a 25 minutes meeting.
+12 November -
+we have a 15 minutes meeting.
 
 Tushant-
 What I did till last meeting:
-I started working on signup page, adding checks and logics to page
+I started working on edit profile page, adding checks and logics to page
 
 What I did after this meeting:
-I worked on styling page, removing errors and finding errors in members files to be solved.
+I worked on checking and saving data, also making sure that my code is compliant to the instructions given.
 
 Where I took help:
-I took help in designing the page.
+I took help in redirecting the page.
 
 Jaisika -
 
 what I did till last meeting:
-I started working on Login page and css for it. 
+I started working on Manage Employees page, by putting adding and delete option for it. 
 
 What I did after this meeting:
-I did some practice on github and made myself comfortable with the GitHub environment. Also continued finishing my login feature.
+I worked on my code as I was facing some issues with saving the data and loading it.
 
 Where I took help:
-I need help with making issues and milestones on Github.
+I need help with the delete functionality.
 
 
 Varun - 
 
 what I did till last meeting:
-I started working on Logout page and forgot Password. 
+I started working on customer service page. 
 
 What I did after this meeting:
-I started practicing with object-oriented PHP and also searched for some commercial payroll application to make our one of that standard.
+I started redirecting to my page from the home page and made sure that all the functionalities would work.
 
 Where I took help:
-I need help in PHP and Github.
+I need help with fetchAPI.
 
