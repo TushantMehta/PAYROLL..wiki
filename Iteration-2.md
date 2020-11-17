@@ -15,12 +15,15 @@ As well as, As here we provide use cases, class diagrams and wireframes for our 
 
 ### **Our use cases are:**
 Edit Profile:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/useCase/EditProfile.png)
 
 Manage Employees:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/useCase/manageEmp.jpeg)
 
 Customer Service:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/useCase/customerService.jpeg)
 
 
@@ -28,18 +31,22 @@ Customer Service:
 ### **Our class diagram:**
 
 Employee:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/classDiagram/employees.jpeg)
 
 
 ### **WireFrames:**
 
 Edit Profile:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/editProfile.jpeg)
 
 Manage Employees:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/manageEmployees.jpeg)
 
 Customer Service:
+
 ![](https://github.com/TushantMehta/PAYROLL./blob/master/img/iteration%202/wireframes/customerService.jpeg)
 
 
