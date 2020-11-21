@@ -8,6 +8,9 @@ In iteration two we are on the second stage of developing our Payroll site, in t
 ## Jaisika Singh - worked on Manage Employees Page (4 marks)
 ## Varun Sidhu - Worked on customer service page (3 marks)
 
+## Here is the link of iteration#2 featuers: 
+https://studentvcc-my.sharepoint.com/personal/000435076_student_vcc_ca/_layouts/15/onedrive.aspx?id=%2Fpersonal%2F000435076%5Fstudent%5Fvcc%5Fca%2FDocuments%2FPayroll%2FIteration2&originalPath=aHR0cHM6Ly9zdHVkZW50dmNjLW15LnNoYXJlcG9pbnQuY29tLzpmOi9nL3BlcnNvbmFsLzAwMDQzNTA3Nl9zdHVkZW50X3ZjY19jYS9FcWxESlN1bEtUNUx1aFcyZGgxLXlDSUI4Mm5aX2E2V1RWSE0wRXZuOE1yVWJBP3J0aW1lPUpqNU9ZbVNPMkVn
+
 You can find out about feature in Releasenotes.md 
 As well as, As here we provide use cases, class diagrams and wireframes for our website.
 
